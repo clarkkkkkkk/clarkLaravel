@@ -11,7 +11,7 @@ class ClarkController extends Controller
     {
         $blog = Clark::orderBy('created_at', 'desc')->get();
 
-        // Render a Blade view: resources/views/blog/content1.blade.php
+        // Render a Blade view: resources/views/blog/content1.blade.phppppp
         return view('blog.content1', ["blog" => $blog]);
     }
 }
